@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "java",
+			"path": ".."
+		},
+		{
+			"name": "funshion",
+			"path": "../funshion"
+		}
+	],
+	"settings": {}
+}
